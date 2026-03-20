@@ -7,11 +7,13 @@ import Navbar from './components/Navbar'
 import AuthProvider  from "./context/AuthContext";
 
 import './App.css'
+import CartProvider from './context/CartContext'
 
 function App() {
   
    return(
     <AuthProvider>
+      <CartProvider>
      <div className="app">
      <Navbar/>
      <Routes>
@@ -22,6 +24,7 @@ function App() {
 
   </Routes>
   </div>
+  </CartProvider>
     </AuthProvider>
     
 
